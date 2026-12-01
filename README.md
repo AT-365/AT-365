@@ -21,6 +21,9 @@ I combine hands-on work in data, databases, programming, analytics, and applied 
 
 ## Selected projects
 
+### [Hospital Readmission Data Warehouse](https://github.com/AT-365/csci7435-hospital-readmission-warehouse) — Completed
+Built a PostgreSQL dimensional data warehouse from 53,543 public CMS source records using SQL-only ETL, with 57 of 57 validation checks passing and four OLAP business questions relating hospital readmission performance to rating, ownership, rurality, cost, and capacity. A measured materialized-view optimization reduced median query execution time by 76.9% and 90.7% across two benchmark sessions, with identical results.
+
 ### Educational Visual Intelligence / Chart-to-Data Pipeline — In progress
 Building a system that converts educational chart images into structured CSV/JSON data using OpenCV/OCR and transformer-based chart models, then extends the output through validation, ETL, dimensional warehousing, and visualization.
 
@@ -44,7 +47,7 @@ Built a hybrid Azure Ubuntu lab and executable Python Zero Trust policy engine t
 
 ## Portfolio development
 
-The completed Data Mining, Savannah database, Zero Trust, and Airline Network Pathfinding repositories are recruiter-ready and linked above. Additional projects will be linked as their documentation is finalized.
+The completed Hospital Readmission Data Warehouse, Data Mining, Savannah database, Zero Trust, and Airline Network Pathfinding repositories are recruiter-ready and linked above. Additional projects will be linked as their documentation is finalized.
 
 ## Connect
 
